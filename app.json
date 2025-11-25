@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Multi Tenant Mobile",
+    "slug": "multi-tenant-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "multitenant",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#101828"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.xtechs.multitenant"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#101828"
+      },
+      "package": "com.xtechs.multitenant"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "00000000-0000-0000-0000-000000000000"
+      }
+    }
+  }
+}
+
